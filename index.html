@@ -1,1 +1,92 @@
-n
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080b09">
+<title>HODOK LAUNCHER</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;background:#080b09;color:#f4f7f4;
+ font-family:-apple-system,BlinkMacSystemFont,sans-serif;
+ padding:22px 18px 40px;
+}
+header{display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:25px;font-weight:900;letter-spacing:1px}
+.logo span{color:#70d66b}
+.version{color:#89948a;font-size:12px}
+.hero{
+ margin-top:30px;padding:24px 20px;border-radius:22px;
+ background:linear-gradient(145deg,#183820,#101c13);
+ border:1px solid #315c37;
+}
+.tag{color:#8ee68a;font-size:11px;letter-spacing:2px}
+h1{font-size:29px;margin:14px 0 8px}
+p{color:#a8b3a8;line-height:1.5}
+button{
+ border:0;border-radius:13px;padding:15px;
+ font-size:15px;font-weight:700;cursor:pointer;
+}
+.play{width:100%;background:#75d66e;color:#081008;margin-top:15px}
+section{margin-top:30px}
+h2{font-size:18px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.item{
+ background:#151b16;border:1px solid #28342a;
+ padding:18px;border-radius:16px;
+}
+.item b{display:block;margin-bottom:7px}
+.item small{color:#89948a}
+select{
+ background:#151b16;color:white;border:1px solid #405144;
+ padding:12px;border-radius:10px;width:100%;
+}
+footer{margin-top:35px;text-align:center;color:#687269;font-size:12px}
+</style>
+</head>
+<body>
+<header>
+ <div>
+  <div class="logo">HODOK<span>.</span></div>
+  <div class="version">JAVA LAUNCHER</div>
+ </div>
+ <div> <span style="color:#75d66e">●</span> BETA </div>
+</header>
+
+<div class="hero">
+ <div class="tag">YOUR MINECRAFT EXPERIENCE</div>
+ <h1>Minecraft Java</h1>
+ <p>Твой мир. Твои правила. Твой Minecraft.</p>
+ <button class="play" onclick="alert('Запуск Java будет добавлен в следующих версиях!')">
+  ▶ &nbsp; ЗАПУСТИТЬ
+ </button>
+</div>
+
+<section>
+ <h2>Версия игры</h2>
+ <select id="version">
+  <option>1.21.4</option>
+  <option>1.20.4</option>
+  <option>1.19.4</option>
+  <option>1.18.2</option>
+  <option>1.16.5</option>
+ </select>
+</section>
+
+<section>
+ <h2>Управление</h2>
+ <div class="grid">
+  <div class="item"><b>🧩 Моды</b><small>Управление модами</small></div>
+  <div class="item"><b>🌍 Миры</b><small>Твои сохранения</small></div>
+  <div class="item"><b>⚙️ Настройки</b><small>Параметры игры</small></div>
+  <div class="item"><b>👤 Аккаунт</b><small>Microsoft</small></div>
+ </div>
+</section>
+
+<footer>
+ HODOK LAUNCHER · VERSION 0.1.0
+</footer>
+</body>
+</html>
